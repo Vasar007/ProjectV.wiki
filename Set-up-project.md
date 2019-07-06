@@ -26,7 +26,7 @@ After installation you should create database with name "**thing_appraiser**" an
 
 - ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql
 
-Then specify your connection string (i.e. node with key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
+Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
 
 - ThingAppraiser/WebServices/ConfigurationWebService/App.config
 - ThingAppraiser/Library/Core/App.config
