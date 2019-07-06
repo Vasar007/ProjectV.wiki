@@ -73,4 +73,4 @@ ThingAppraiser has three ways of communication with user:
 - Console application;
 - Telegram bot service.
 
-Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Lib directly (at this moment). That is why you should lauch desktop app and Telegram bot service with Web services but Console can be started without other services.
+Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Library directly (at this moment). That is why you should lauch desktop app and Telegram bot service with Web services but Console can be started without other services.
