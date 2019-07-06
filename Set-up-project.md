@@ -10,15 +10,17 @@ You can install all dependencies using NuGet package manager.
 
 ### .NET Framework
 
-Download and install .NET Framework 4.7.2 ([official link](https://dotnet.microsoft.com/download/dotnet-framework/net472)).
+Download and install **.NET Framework 4.7.2** ([official link](https://dotnet.microsoft.com/download/dotnet-framework/net472)).
 
 ### .NET Core
 
-Download and install .NET Core 2.2 ([official link](https://dotnet.microsoft.com/download)). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with Visual Studio 2017 ([download here](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.107-windows-x64-installer)).
+Download and install **.NET Core 2.2** ([official link](https://dotnet.microsoft.com/download)). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with Visual Studio 2017 ([download here](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.107-windows-x64-installer)).
+
+**Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
 ### Google Drive
 
-One of option to load user data is Google Drive. We use OAuth 2.0 Protocol to interact with it. You should read instructions how to acquire client IDs and secrets [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth). Choose "Installed application client IDs" and follow the steps. When you get credentials download it as json-file and rename to "credentials.json". Put this file to:
+One of option to load user data is Google Drive. We use OAuth 2.0 Protocol to interact with it. You should read instructions how to acquire client IDs and secrets [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth). Choose "**Installed application client IDs**" and follow the steps. When you get credentials download it as json-file and rename to "_credentials.json_". Put this file to:
 
 - ThingAppraiser/Library/Core/
 - ThingAppraiser/WebServices/ProcessingWebService/
@@ -29,25 +31,25 @@ Finally, when users (or you during debugging) connect to Google Drive at first t
 
 Depends on what services you want to use, almost always you need to get API keys/tokens for them. All keys and tokens set as environment variable value with key "ThingAppraiser" (we are going to add other ways to configure service later). Further you can find some instructions how to get credentials for some of the services with which the ThingAppraiser can interact.
 
-You should set environment variable for project on your machine. Variable name (key) is "ThingAppraiser", variable value is depend on services. Example of some services keys/tokens format (for Windows): "BotToken=YOUR_BOT_TOKEN;TmdbApiKey=YOUR_TMDB_API_KEY;OmdbApiKey=YOUR_OMDB_API_KEY;SteamApiKey=YOUR_STEAM_API_KEY".
+You should set environment variable for project on your machine. **Variable name (key)** is "_ThingAppraiser_", variable value is depend on services. Example of some services keys/tokens format (for Windows): "BotToken=YOUR_BOT_TOKEN;TmdbApiKey=YOUR_TMDB_API_KEY;OmdbApiKey=YOUR_OMDB_API_KEY;SteamApiKey=YOUR_STEAM_API_KEY".
 
 #### Settings for Telegram bot service
 
-If you want to use Telegram bot as one of the ThingAppraiser means of communication with the user, you should create bot and set token in environment variable values (remember that variable name (key) is "ThingAppraiser"). Official guide [how to create bot and get token](https://telegrambots.github.io/book/1/quickstart.html). Example: "BotToken=YOUR_BOT_TOKEN".
+If you want to use **Telegram bot** as one of the ThingAppraiser means of communication with the user, you should create bot and set token in environment variable values (remember that variable name (key) is "ThingAppraiser"). Official guide [how to create bot and get token](https://telegrambots.github.io/book/1/quickstart.html). Example: "BotToken=YOUR_BOT_TOKEN".
 
-Next step is set Webhook because through it Telegram sends notifications and other messages to ThingAppraiser. Full instruction [here](https://github.com/TelegramBots/telegram.bot.examples/tree/master/Telegram.Bot.Examples.DotNetCoreWebHook).
+Next step is set Webhook because it is the way in which Telegram sends notifications and other messages to ThingAppraiser services. Full instruction you can read [here](https://github.com/TelegramBots/telegram.bot.examples/tree/master/Telegram.Bot.Examples.DotNetCoreWebHook).
 
-In addition, Telegram is banned in some countries. So you should configure your VPN or Proxy to get around the lockdown (now we does npt support such option).
+**Note**: in addition, Telegram is banned in some countries. So you should configure your VPN or Proxy to get around the lockdown (now we does npt support such option).
 
 #### TMDB service
 
-For movie and series processing ThingAppraiser can use TMDB service. Official introduction guide you can read [here](https://developers.themoviedb.org/3/getting-started/introduction). Also you should set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "TmdbApiKey=YOUR_TMDB_API_KEY".
+For movie and series processing ThingAppraiser can use **TMDB** service. Official introduction guide you can read [here](https://developers.themoviedb.org/3/getting-started/introduction). Also you should set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "TmdbApiKey=YOUR_TMDB_API_KEY".
 
-Please, do not forget that such services as TMDB (or OMDB) have own limits on API calls per day or month. More information you can read in official resources of services that you use in ThingAppraiser.
+**Note**: please, do not forget that such services as TMDB (or OMDB) have own limits on API calls per day or month. More information you can read in official resources of services that you use in ThingAppraiser.
 
 #### OMDB
 
-Other way to work with movie and series for ThingAppraiser is OMDB. Official guide you can read [here](http://www.omdbapi.com/apikey.aspx). Set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "OmdbApiKey=YOUR_OMDB_API_KEY".
+Other way to work with movie and series for ThingAppraiser is **OMDB**. Official guide you can read [here](http://www.omdbapi.com/apikey.aspx). Set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "OmdbApiKey=YOUR_OMDB_API_KEY".
 
 #### Steam
 
