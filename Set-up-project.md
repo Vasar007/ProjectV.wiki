@@ -49,7 +49,7 @@ If you want to use **Telegram bot** as one of the ThingAppraiser means of commun
 
 Next step is set Webhook because it is the way in which Telegram sends notifications and other messages to ThingAppraiser services. Full instruction you can read [here](https://github.com/TelegramBots/telegram.bot.examples/tree/master/Telegram.Bot.Examples.DotNetCoreWebHook).
 
-**Note**: in addition, Telegram is banned in some countries. So you should configure your VPN or Proxy to get around the lockdown (now we does npt support such option).
+**Note**: in addition, Telegram is banned in some countries. So you should configure your VPN or Proxy to get around the lockdown (now we does not support such option).
 
 #### TMDB service
 
@@ -73,4 +73,4 @@ ThingAppraiser has three ways of communication with user:
 - Console application;
 - Telegram bot service.
 
-Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Library directly (at this moment). That is why you should lauch desktop app and Telegram bot service with Web services but Console can be started without other services.
+Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Library directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web services but Console can be started without other services.
