@@ -26,6 +26,13 @@ After installation you should create database with name "**thing_appraiser**" an
 
 - ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql
 
+Then specify your connection string (i.e. node with key is "ConnectionString" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
+
+- ThingAppraiser/WebServices/ConfigurationWebService/App.config
+- ThingAppraiser/Library/Core/App.config
+- ThingAppraiser/Applications/ConsoleApp/App.config
+- ThingAppraiser/Applications/DesktopApp/App.config
+
 **Note**: we recommend to install SQL Server Management Studio (https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
 
 ### Google Drive
