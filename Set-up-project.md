@@ -18,6 +18,16 @@ Download and install **.NET Core 2.2** ([official link](https://dotnet.microsoft
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
+### Database
+
+ThingAppraiser uses MS SQL database to store some intermediate data during appraising. That means you should install Microsoft SQL Server. You can install any edition that you want but we use MS SQL Server 2017 Express. All instructions can be found [here](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
+
+After installation you should create database with name "**thing_appraiser**" and run SQL script from folder:
+
+- ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql
+
+**Note**: we recommend to install SQL Server Management Studio (https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
+
 ### Google Drive
 
 One of option to load user data is Google Drive. We use OAuth 2.0 Protocol to interact with it. You should read instructions how to acquire client IDs and secrets [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth). Choose "**Installed application client IDs**" and follow the steps. When you get credentials download it as json-file and rename to "_credentials.json_". Put this file to:
