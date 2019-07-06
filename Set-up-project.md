@@ -76,8 +76,8 @@ It is important to mention that ThingAppraiser do not use Steam API key for API 
 
 ThingAppraiser has three ways of communication with user:
 
-- Desktop application;
-- Console application;
-- Telegram bot service.
+- [Desktop application](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Applications/DesktopApp);
+- [Console application](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Applications/ConsoleApp);
+- [Telegram bot service](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/WebServices/TelegramBotWebService).
 
 Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Library directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web services but Console can be started without other services.
