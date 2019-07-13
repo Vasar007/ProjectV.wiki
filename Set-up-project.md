@@ -8,7 +8,7 @@ Content:
 	- [.NET Core](#net-core)
 	- [Database](#database)
 	- [Google Drive](#google-drive)
-	- [Environment variables](environment-variables)
+	- [Environment variables](#environment-variables)
 		- [Settings for Telegram bot service](#settings-for-telegram-bot-service)
 		- [TMDB service](#tmdb-service)
 		- [OMDB service](#omdb-service)
