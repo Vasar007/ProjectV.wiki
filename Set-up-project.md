@@ -28,11 +28,11 @@ You can install all dependencies using NuGet package manager.
 
 ### .NET Framework
 
-Download and install **.NET Framework 4.7.2** ([official link](https://dotnet.microsoft.com/download/dotnet-framework/net472)).
+Download and install [**.NET Framework 4.7.2**](https://dotnet.microsoft.com/download/dotnet-framework/net472).
 
 ### .NET Core
 
-Download and install **.NET Core 2.2** ([official link](https://dotnet.microsoft.com/download)). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with Visual Studio 2017 ([download here](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.107-windows-x64-installer)).
+Download and install [**.NET Core 2.2**](https://dotnet.microsoft.com/download). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with [Visual Studio 2017](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.107-windows-x64-installer).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
@@ -42,7 +42,7 @@ ThingAppraiser uses MS SQL database to store some intermediate data during appra
 
 After installation you should create database with name "**thing_appraiser**" and run SQL script from folder:
 
-- ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql
+- [ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql)
 
 Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
 
@@ -51,14 +51,14 @@ Then specify your connection string (i.e. node which key is "**ConnectionString*
 - [ThingAppraiser/Applications/ConsoleApp/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config)
 - [ThingAppraiser/Applications/DesktopApp/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)
 
-**Note**: we recommend to install SQL Server Management Studio (https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
+**Note**: we recommend to install [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
 
 ### Google Drive
 
 One of option to load user data is Google Drive. We use OAuth 2.0 Protocol to interact with it. You should read instructions how to acquire client IDs and secrets [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth). Choose "**Installed application client IDs**" and follow the steps. When you get credentials download it as json-file and rename to "_credentials.json_". Put this file to:
 
-- ThingAppraiser/Library/Core/
-- ThingAppraiser/WebServices/ProcessingWebService/
+- [ThingAppraiser/Library/Core/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Library/Core)
+- [ThingAppraiser/WebServices/ProcessingWebService/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/WebServices/ProcessingWebService)
 
 Finally, when users (or you during debugging) connect to Google Drive at first time they should enter their account login and password and allow ThingAppraiser app use files from Google Drive if they want to load data from Google Drive directly.
 
