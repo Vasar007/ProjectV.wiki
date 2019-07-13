@@ -1,5 +1,23 @@
 # ThingAppraiser set up guide
 
+Content:
+
+- [Dependencies](#dependencies)
+- [Installation guide](#installation-guide)
+	- [.NET Framework](#net-framework)
+	- [.NET Core](#net-core)
+	- [Database](#database)
+	- [Google Drive](#google-drive)
+	- [Environment variables](environment-variables)
+		- [Settings for Telegram bot service](#settings-for-telegram-bot-service)
+		- [TMDB service](#tmdb-service)
+		- [OMDB service](#omdb-servie)
+		- [Steam](#steam)
+	- [Matlab](#matlab)
+		- [Set up Matlab](#set-up-matlab)
+		- [Additional MathWorks Resources](#additional-mathworks-resources)
+- [Launch](#launch)
+
 ## Dependencies
 
 Target .NET Standard is 2.0 for libraries, .NET Core is 2.2 for web services and .NET Framework is 4.7.2 for desktop app. Version of C# is 7.1.
@@ -64,7 +82,7 @@ For movie and series processing ThingAppraiser can use **TMDB** service. Officia
 
 **Note**: please, do not forget that such services as TMDB (or OMDB) have own limits on API calls per day or month. More information you can read in official resources of services that you use in ThingAppraiser.
 
-#### OMDB
+#### OMDB service
 
 Other way to work with movie and series for ThingAppraiser is **OMDB**. Official guide you can read [here](http://www.omdbapi.com/apikey.aspx). Set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "OmdbApiKey=YOUR_OMDB_API_KEY".
 
@@ -78,11 +96,7 @@ You can note that one of our appraisers call MATLAB runtime to compute rating of
 
 Unfortunately, MATLAB runtime consumes a lot of memory and first calls are really slow (at this point of time, may be we will try to optimize it). That is why we do not recommend use this appraiser in service. But if no matter what you decide to use _FuzzyAppraiser_, further you can find steps to configure MATLAB environment for this feature.
 
-#### Getting Started with the FuzzyController .NET Assembly
-
-The Library Compiler in MATLAB® Compiler SDK™ creates Microsoft® .NET Assemblies that can be integrated with applications written in .NET. It also generates sample .NET driver code that can be used to integrate and test the generated components. You can use this guide to set up your environment and run your sample driver application.
-
-#### Prerequisites for MATLAB using
+#### Set up Matlab
 
 1. [Install and Configure the MATLAB Runtime](https://www.mathworks.com/help/compiler/install-the-matlab-runtime.html).
 Complete this step only if you have not installed the MATLAB Runtime while installing the .NET Assembly. 
