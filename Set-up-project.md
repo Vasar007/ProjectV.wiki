@@ -36,7 +36,7 @@ Download and install [**.NET Core 2.2**](https://dotnet.microsoft.com/download).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
-**Note 2**: you can configure ports and addresses of .NET Core projects in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config), [ConsoleApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)).
+**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config), [ConsoleApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)).
 
 ### Database
 
