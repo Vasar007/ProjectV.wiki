@@ -36,6 +36,8 @@ Download and install [**.NET Core 2.2**](https://dotnet.microsoft.com/download).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
+**Note 2**: you can configure ports and addresses of .NET Core projects in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config), [ConsoleApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)).
+
 ### Database
 
 ThingAppraiser uses MS SQL database to store some intermediate data during appraising. That means you should install Microsoft SQL Server. You can install any edition that you want but we use MS SQL Server 2017 Express. All instructions can be found [here](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
