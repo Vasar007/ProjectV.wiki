@@ -11,7 +11,7 @@ Content:
 	- [Environment variables](environment-variables)
 		- [Settings for Telegram bot service](#settings-for-telegram-bot-service)
 		- [TMDB service](#tmdb-service)
-		- [OMDB service](#omdb-servie)
+		- [OMDB service](#omdb-service)
 		- [Steam](#steam)
 	- [Matlab](#matlab)
 		- [Set up Matlab](#set-up-matlab)
