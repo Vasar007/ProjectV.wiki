@@ -28,10 +28,10 @@ After installation you should create database with name "**thing_appraiser**" an
 
 Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
 
-- ThingAppraiser/WebServices/ConfigurationWebService/App.config
-- ThingAppraiser/Library/Core/App.config
-- ThingAppraiser/Applications/ConsoleApp/App.config
-- ThingAppraiser/Applications/DesktopApp/App.config
+- [ThingAppraiser/WebServices/ConfigurationWebService/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config)
+- [ThingAppraiser/Library/Core/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)
+- [ThingAppraiser/Applications/ConsoleApp/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config)
+- [ThingAppraiser/Applications/DesktopApp/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)
 
 **Note**: we recommend to install SQL Server Management Studio (https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
 
@@ -71,6 +71,31 @@ Other way to work with movie and series for ThingAppraiser is **OMDB**. Official
 #### Steam
 
 It is important to mention that ThingAppraiser do not use Steam API key for API calls because Steam allows some calls without specifying key. But if you want to use all opportunities of Steam API, which is not officially documented by the way, you should get API key. Instructions you can find [here](https://steamcommunity.com/dev). Set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "SteamApiKey=YOUR_STEAM_API_KEY".
+
+### Matlab
+
+You can note that one of our appraisers call MATLAB runtime to compute rating of Things. This appraiser use [Fuzzy Logic Toolbox](https://www.mathworks.com/products/fuzzy-logic.html) based on trained model for movies. Looking at results feature works pretty good.
+
+Unfortunately, MATLAB runtime consumes a lot of memory and first calls are really slow (at this point of time, may be we will try to optimize it). That is why we do not recommend use this appraiser in service. But if no matter what you decide to use _FuzzyAppraiser_, further you can find steps to configure MATLAB environment for this feature.
+
+#### Getting Started with the FuzzyController .NET Assembly
+
+The Library Compiler in MATLAB® Compiler SDK™ creates Microsoft® .NET Assemblies that can be integrated with applications written in .NET. It also generates sample .NET driver code that can be used to integrate and test the generated components. You can use this guide to set up your environment and run your sample driver application.
+
+#### Prerequisites for MATLAB using
+
+1. [Install and Configure the MATLAB Runtime](https://www.mathworks.com/help/compiler/install-the-matlab-runtime.html).
+Complete this step only if you have not installed the MATLAB Runtime while installing the .NET Assembly. 
+
+2. [Configure the .NET Environment](https://www.mathworks.com/help/compiler_sdk/dotnet/matlab-builder-ne-prerequisites.html).
+You can find all necessary libs in [ThingAppraiser/ThingAppraiser/Library/FuzzyLogicSystem/MATLAB libs/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Library/FuzzyLogicSystem/MATLAB%20libs). Add reference to all three libs in this folder to [**Appraisers**](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Appraisers/Appraisers.csproj) project.
+
+#### Additional MathWorks Resources
+
+- [.NET Assembly Integration](https://www.mathworks.com/help/compiler_sdk/dotnet_assemblies.html);
+- [.NET MWArray API](https://www.mathworks.com/help/dotnetbuilder/MWArrayAPI/html/N_MathWorks_MATLAB_NET_Arrays.htm).
+
+**Note**: you can compile project with MATLAB only in "x64" solution platform. Check that you set up right platform in your project properties.
 
 ### Launch
 
