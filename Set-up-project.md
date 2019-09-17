@@ -46,7 +46,7 @@ After installation you should create database with name "**thing_appraiser**" an
 
 - [ThingAppraiser/Libraries/DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/DAL/SQLScripts/InitialScript.sql)
 
-Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
+Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Core/App.config)) in files:
 
 - [ThingAppraiser/WebServices/ConfigurationWebService/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config)
 - [ThingAppraiser/Libraries/Core/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Core/App.config)
@@ -70,7 +70,7 @@ Depends on what services you want to use, almost always you need to get API keys
 
 You should set environment variable for project on your machine. **Variable name (key)** is "_ThingAppraiser_", variable value is depend on services and should separate from each other by ";" symbol. Example of some services keys/tokens format (for Windows): "BotToken=YOUR_BOT_TOKEN;TmdbApiKey=YOUR_TMDB_API_KEY;OmdbApiKey=YOUR_OMDB_API_KEY;SteamApiKey=YOUR_STEAM_API_KEY".
 
-**Note**: you also can set almost variables in [Options class](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/Options.cs) but some values can be placed in other "Options" classes (e.g. you can set bot token in [BotConfiguration](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/TelegramBotWebService/BotConfiguration.cs) class and so on).
+**Note**: you also can set almost variables in [Options class](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Core/Options.cs) but some values can be placed in other "Options" classes (e.g. you can set bot token in [BotConfiguration](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/TelegramBotWebService/BotConfiguration.cs) class and so on).
 
 #### Settings for Telegram bot service
 
@@ -106,7 +106,7 @@ Unfortunately, MATLAB runtime consumes a lot of memory and first calls are reall
 Complete this step only if you have not installed the MATLAB Runtime while installing the .NET Assembly. 
 
 2. [Configure the .NET Environment](https://www.mathworks.com/help/compiler_sdk/dotnet/matlab-builder-ne-prerequisites.html).
-You can find all necessary libs in [ThingAppraiser/ThingAppraiser/Library/FuzzyLogicSystem/MATLAB libs/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Library/FuzzyLogicSystem/MATLAB%20libs). Add reference to all three libs in this folder to [**Appraisers**](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Appraisers/Appraisers.csproj) project.
+You can find all necessary libs in [ThingAppraiser/ThingAppraiser/Libraries/FuzzyLogicSystem/MATLAB libs/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Libraries/FuzzyLogicSystem/MATLAB%20libs). Add reference to all three libs in this folder to [**Appraisers**](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Appraisers/Appraisers.csproj) project.
 
 #### Additional MathWorks Resources
 
@@ -123,4 +123,4 @@ ThingAppraiser has three ways of communication with user:
 - [Console application](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Applications/ConsoleApp);
 - [Telegram bot service](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/WebServices/TelegramBotWebService).
 
-Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Library directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web services but Console can be started without other services.
+Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ThingAppraiser Web services and process responses. On the other hand, Console app uses ThingAppraiser Libraries directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web services but Console can be started without other services.
