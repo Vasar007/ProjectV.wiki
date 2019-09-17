@@ -44,7 +44,7 @@ ThingAppraiser uses MS SQL database to store some intermediate data during appra
 
 After installation you should create database with name "**thing_appraiser**" and run SQL script from folder:
 
-- [ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/DAL/SQLScripts/InitialScript.sql)
+- [ThingAppraiser/Libraries/DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/DAL/SQLScripts/InitialScript.sql)
 
 Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
 
