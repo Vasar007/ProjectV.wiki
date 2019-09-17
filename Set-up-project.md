@@ -36,7 +36,7 @@ Download and install [**.NET Core 2.2**](https://dotnet.microsoft.com/download).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
-**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config), [ConsoleApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)).
+**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Core/App.config), [ConsoleApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)).
 
 ### Database
 
@@ -49,7 +49,7 @@ After installation you should create database with name "**thing_appraiser**" an
 Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)) in files:
 
 - [ThingAppraiser/WebServices/ConfigurationWebService/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/WebServices/ConfigurationWebService/App.config)
-- [ThingAppraiser/Library/Core/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Library/Core/App.config)
+- [ThingAppraiser/Libraries/Core/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Core/App.config)
 - [ThingAppraiser/Applications/ConsoleApp/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/ConsoleApp/App.config)
 - [ThingAppraiser/Applications/DesktopApp/App.config](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Applications/DesktopApp/App.config)
 
@@ -59,7 +59,7 @@ Then specify your connection string (i.e. node which key is "**ConnectionString*
 
 One of option to load user data is Google Drive. We use OAuth 2.0 Protocol to interact with it. You should read instructions how to acquire client IDs and secrets [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth). Choose "**Installed application client IDs**" and follow the steps. When you get credentials download it as json-file and rename to "_credentials.json_". Put this file to:
 
-- [ThingAppraiser/Library/Core/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Library/Core)
+- [ThingAppraiser/Libraries/Core/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Libraries/Core)
 - [ThingAppraiser/WebServices/ProcessingWebService/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/WebServices/ProcessingWebService)
 
 Finally, when users (or you during debugging) connect to Google Drive at first time they should enter their account login and password and allow ThingAppraiser app use files from Google Drive if they want to load data from Google Drive directly.
