@@ -1,5 +1,7 @@
 # ThingAppraiser set up guide
 
+This page are actual only for master branch. Other branches can have own dependencies which are not covered by this guide.
+
 Content:
 
 - [Dependencies](#dependencies)
