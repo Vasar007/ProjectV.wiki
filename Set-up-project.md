@@ -6,7 +6,6 @@ Content:
 
 - [Dependencies](#dependencies)
 - [Installation guide](#installation-guide)
-	- [.NET Framework](#net-framework)
 	- [.NET Core](#net-core)
 	- [Database](#database)
 	- [Google Drive](#google-drive)
@@ -15,9 +14,6 @@ Content:
 		- [TMDB service](#tmdb-service)
 		- [OMDB service](#omdb-service)
 		- [Steam](#steam)
-	- [Matlab](#matlab)
-		- [Set up Matlab](#set-up-matlab)
-		- [Additional MathWorks Resources](#additional-mathworks-resources)
 - [Launch](#launch)
 
 ## Dependencies
