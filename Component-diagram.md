@@ -1,5 +1,5 @@
-# ThingAppraiser component diagram
+# ProjectV component diagram
 
-Full component diagram of ThingAppraiser (diagram is up-to-date):
+Full component diagram of ProjectV (diagram is up-to-date):
 
-![ThingAppraiser component diagram](https://github.com/Vasar007/ThingAppraiser/blob/master/Media/ThingAppraiser_component_diagram.png "Component diagram")
+![ProjectV component diagram](https://github.com/Vasar007/ProjectV/blob/master/Media/ThingAppraiser_component_diagram.png "Component diagram")
