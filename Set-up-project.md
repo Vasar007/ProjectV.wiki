@@ -22,19 +22,15 @@ Content:
 
 ## Dependencies
 
-Target .NET Standard is 2.0 for libraries, .NET Core is 2.2 for web services and .NET Framework is 4.7.2 for desktop app. Version of C# is 7.1.
+Target .NET Standard is 2.1 for libraries, .NET Core is 3.1 for web services and for desktop app. Version of C# is 8.0.
 
 You can install all dependencies using NuGet package manager.
 
 ## Installation guide
 
-### .NET Framework
-
-Download and install [**.NET Framework 4.7.2**](https://dotnet.microsoft.com/download/dotnet-framework/net472).
-
 ### .NET Core
 
-Download and install [**.NET Core 2.2**](https://dotnet.microsoft.com/download). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with [Visual Studio 2017](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.107-windows-x64-installer).
+Download and install [**.NET Core 3.1**](https://dotnet.microsoft.com/download). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with Visual Studio 2019.
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
@@ -95,27 +91,6 @@ Other way to work with movie and series for ThingAppraiser is **OMDB**. Official
 #### Steam
 
 It is important to mention that ThingAppraiser do not use Steam API key for API calls because Steam allows some calls without specifying key. But if you want to use all opportunities of Steam API, which is not officially documented by the way, you should get API key. Instructions you can find [here](https://steamcommunity.com/dev). Set your API key in environment variable values (remember that variable name (key) is "ThingAppraiser"). Example: "SteamApiKey=YOUR_STEAM_API_KEY".
-
-### Matlab
-
-You can note that one of our appraisers call MATLAB runtime to compute rating of Things. This appraiser use [Fuzzy Logic Toolbox](https://www.mathworks.com/products/fuzzy-logic.html) based on trained model for movies. Looking at results feature works pretty good.
-
-Unfortunately, MATLAB runtime consumes a lot of memory and first calls are really slow (at this point of time, may be we will try to optimize it). That is why we do not recommend use this appraiser in service. But if no matter what you decide to use _FuzzyAppraiser_, further you can find steps to configure MATLAB environment for this feature.
-
-#### Set up Matlab
-
-1. [Install and Configure the MATLAB Runtime](https://www.mathworks.com/help/compiler/install-the-matlab-runtime.html).
-Complete this step only if you have not installed the MATLAB Runtime while installing the .NET Assembly. 
-
-2. [Configure the .NET Environment](https://www.mathworks.com/help/compiler_sdk/dotnet/matlab-builder-ne-prerequisites.html).
-You can find all necessary libs in [ThingAppraiser/ThingAppraiser/Libraries/FuzzyLogicSystem/MATLAB libs/](https://github.com/Vasar007/ThingAppraiser/tree/master/ThingAppraiser/Libraries/FuzzyLogicSystem/MATLAB%20libs). Add reference to all three libs in this folder to [**Appraisers**](https://github.com/Vasar007/ThingAppraiser/blob/master/ThingAppraiser/Libraries/Appraisers/Appraisers.csproj) project.
-
-#### Additional MathWorks Resources
-
-- [.NET Assembly Integration](https://www.mathworks.com/help/compiler_sdk/dotnet_assemblies.html);
-- [.NET MWArray API](https://www.mathworks.com/help/dotnetbuilder/MWArrayAPI/html/N_MathWorks_MATLAB_NET_Arrays.htm).
-
-**Note**: you can compile project with MATLAB only in "x64" solution platform. Check that you set up right platform in your project properties.
 
 ### Launch
 
