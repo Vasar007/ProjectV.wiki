@@ -63,7 +63,7 @@ Depends on what services you want to use, almost always you need to get API keys
 
 You should set environment variable for project on your machine. **Variable name (key)** is "_ProjectV_", variable value is depend on services and should separate from each other by ";" symbol. Example of some services keys/tokens format (for Windows): "BotToken=YOUR_BOT_TOKEN;TmdbApiKey=YOUR_TMDB_API_KEY;OmdbApiKey=YOUR_OMDB_API_KEY;SteamApiKey=YOUR_STEAM_API_KEY".
 
-**Note**: you also can set almost variables in [Options class](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/Options.cs) but some values can be placed in other "Options" classes (e.g. you can set bot token in [BotConfiguration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.TelegramBotWebService/BotConfiguration.cs) class and so on).
+**Note**: you also can set almost variables in [ApiOptions class](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/ApiOptions.cs) but some values can be placed in other "ApiOptions" classes (e.g. you can set bot token in [BotConfiguration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.TelegramBotWebService/BotConfiguration.cs) class and so on).
 
 #### Settings for Telegram bot service
 
