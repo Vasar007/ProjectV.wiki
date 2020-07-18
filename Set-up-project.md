@@ -30,7 +30,7 @@ Download and install [**.NET Core 3.1**](https://dotnet.microsoft.com/download).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
-**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [Configuration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json)).
+**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [Configuration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json)).
 
 ### Database
 
