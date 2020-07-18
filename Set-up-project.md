@@ -30,7 +30,7 @@ Download and install [**.NET Core 3.1**](https://dotnet.microsoft.com/download).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
-**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in config files ([Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [Configuration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json)).
+**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in config files ([Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [Configuration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json), [ConsoleApp](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config)).
 
 ### Database
 
@@ -42,10 +42,9 @@ After installation you should create database with name "**ProjectV**" and run S
 
 Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config)) in files:
 
-- [ProjectV/WebServices/ProjectV.ConfigurationWebService/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.ConfigurationWebService/App.config)
 - [ProjectV/Libraries/ProjectV.Core/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config)
-- [ProjectV/Applications/CProjectV.onsoleApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config)
-- [ProjectV/Applications/ProjectV.DesktopApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.DesktopApp/App.config)
+- [ProjectV/Libraries/ProjectV.Configuration/config.json](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json)
+- [ProjectV/Applications/ProjectV.ConsoleApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config)
 
 **Note**: we recommend to install [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
 
