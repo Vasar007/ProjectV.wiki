@@ -30,7 +30,7 @@ Download and install [**.NET Core 3.1**](https://dotnet.microsoft.com/download).
 
 **Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
 
-**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/Core/App.config), [ConsoleApp](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/DesktopApp/App.config)).
+**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in App.config files ([ConfigurationWebService](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.ConfigurationWebService/App.config), [Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [ConsoleApp](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config), [DesktopApp](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.DesktopApp/App.config)).
 
 ### Database
 
@@ -38,14 +38,14 @@ ProjectV uses MS SQL database to store some intermediate data during appraising.
 
 After installation you should create database with name "**ProjectV**" and run SQL script from folder:
 
-- [ProjectV/Libraries/DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/DAL/SQLScripts/InitialScript.sql)
+- [ProjectV/Libraries/ProjectV.DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.DAL/SQLScripts/InitialScript.sql)
 
-Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/Core/App.config)) in files:
+Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config)) in files:
 
-- [ProjectV/WebServices/ConfigurationWebService/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ConfigurationWebService/App.config)
-- [ProjectV/Libraries/Core/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/Core/App.config)
-- [ProjectV/Applications/ConsoleApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ConsoleApp/App.config)
-- [ProjectV/Applications/DesktopApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/DesktopApp/App.config)
+- [ProjectV/WebServices/ProjectV.ConfigurationWebService/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.ConfigurationWebService/App.config)
+- [ProjectV/Libraries/ProjectV.Core/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config)
+- [ProjectV/Applications/CProjectV.onsoleApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config)
+- [ProjectV/Applications/ProjectV.DesktopApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.DesktopApp/App.config)
 
 **Note**: we recommend to install [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
 
@@ -53,8 +53,8 @@ Then specify your connection string (i.e. node which key is "**ConnectionString*
 
 One of option to load user data is Google Drive. We use OAuth 2.0 Protocol to interact with it. You should read instructions how to acquire client IDs and secrets [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth). Choose "**Installed application client IDs**" and follow the steps. When you get credentials download it as json-file and rename to "_credentials.json_". Put this file to:
 
-- [ProjectV/Libraries/Core/](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Libraries/Core)
-- [ProjectV/WebServices/ProcessingWebService/](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProcessingWebService)
+- [ProjectV/Libraries/ProjectV.Core/](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Libraries/ProjectV.Core)
+- [ProjectV/WebServices/ProjectV.ProcessingWebService/](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProjectV.ProcessingWebService)
 
 Finally, when users (or you during debugging) connect to Google Drive at first time they should enter their account login and password and allow ProjectV app use files from Google Drive if they want to load data from Google Drive directly.
 
@@ -64,7 +64,7 @@ Depends on what services you want to use, almost always you need to get API keys
 
 You should set environment variable for project on your machine. **Variable name (key)** is "_ProjectV_", variable value is depend on services and should separate from each other by ";" symbol. Example of some services keys/tokens format (for Windows): "BotToken=YOUR_BOT_TOKEN;TmdbApiKey=YOUR_TMDB_API_KEY;OmdbApiKey=YOUR_OMDB_API_KEY;SteamApiKey=YOUR_STEAM_API_KEY".
 
-**Note**: you also can set almost variables in [Options class](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/Core/Options.cs) but some values can be placed in other "Options" classes (e.g. you can set bot token in [BotConfiguration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/TelegramBotWebService/BotConfiguration.cs) class and so on).
+**Note**: you also can set almost variables in [Options class](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/Options.cs) but some values can be placed in other "Options" classes (e.g. you can set bot token in [BotConfiguration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/WebServices/ProjectV.TelegramBotWebService/BotConfiguration.cs) class and so on).
 
 #### Settings for Telegram bot service
 
@@ -92,8 +92,8 @@ It is important to mention that ProjectV do not use Steam API key for API calls 
 
 ProjectV has three ways of communication with user:
 
-- [Desktop application](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Applications/DesktopApp);
-- [Console application](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Applications/ConsoleApp);
-- [Telegram bot service](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/TelegramBotWebService).
+- [Desktop application](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Applications/ProjectV.DesktopApp);
+- [Console application](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Applications/ProjectV.ConsoleApp);
+- [Telegram bot service](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProjectV.TelegramBotWebService).
 
 Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ProjectV Web services and process responses. On the other hand, Console app uses ProjectV Libraries directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web services but Console can be started without other services.
