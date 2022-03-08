@@ -18,35 +18,21 @@ Content:
 
 ## Dependencies
 
-Target .NET Standard is 2.1 for libraries, .NET Core is 3.1 for web services and for desktop app. Version of C# is 8.0.
+Target .NET is 6.0 for all projects. Version of C# is 10.0.
 
 You can install all dependencies using NuGet package manager.
 
 ## Installation guide
 
-### .NET Core
+### .NET 6
 
-Download and install [**.NET Core 3.1**](https://dotnet.microsoft.com/download). Feel free to install any minor version of .NET Core but we recommend to use .NET Core SDK latest version that is compatible with Visual Studio 2019.
+Download and install [**.NET 6**](https://dotnet.microsoft.com/download). Feel free to install any minor version of .NET 6 but we recommend to use .NET 6 SDK latest version that is compatible with Visual Studio 2022.
 
-**Note**: also this .NET Core SDK allows you to create .NET Standard libraries.
-
-**Note 2**: if you change ports and addresses of .NET Core projects, do not forget to also change same options in config files ([Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [Configuration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json), [ConsoleApp](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config)).
+**Note**: if you change ports and addresses of .NET 6 projects, do not forget to also change same options in config files ([Core](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config), [Configuration](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json).
 
 ### Database
 
-ProjectV uses MS SQL database to store some intermediate data during appraising. That means you should install Microsoft SQL Server. You can install any edition that you want but we use MS SQL Server 2017 Express. All instructions can be found [here](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
-
-After installation you should create database with name "**ProjectV**" and run SQL script from folder:
-
-- [ProjectV/Libraries/ProjectV.DAL/SQLScripts/InitialScript.sql](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.DAL/SQLScripts/InitialScript.sql)
-
-Then specify your connection string (i.e. node which key is "**ConnectionString**" and value is content of connection string, example you can see [here](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config)) in files:
-
-- [ProjectV/Libraries/ProjectV.Core/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Core/App.config)
-- [ProjectV/Libraries/ProjectV.Configuration/config.json](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Libraries/ProjectV.Configuration/config.json)
-- [ProjectV/Applications/ProjectV.ConsoleApp/App.config](https://github.com/Vasar007/ProjectV/blob/master/ProjectV/Applications/ProjectV.ConsoleApp/App.config)
-
-**Note**: we recommend to install [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) because it actually makes it much easier to work with MS SQL Server.
+ProjectV uses database to store some intermediate data during appraising. However, for now it was completely disabled. We have plans to continue on working with DB in the future thought.
 
 ### Google Drive
 
@@ -89,10 +75,22 @@ It is important to mention that ProjectV do not use Steam API key for API calls 
 
 ### Launch
 
+#### Web-services
+
+ProjectV has three ways of communication with user:
+
+- [Processing web-service](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProjectV.ProcessingWebService);
+- [Configuration web-service](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProjectV.ConfigurationWebService);
+- [Communication web-service](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProjectV.CommunicationWebService).
+
+Communication web-service is public gateway for all input request from clients. Client sends request to communication service. Then communication serivce requests pipeline config from configuration web-service. Then communication sends all the data and pipeline config to the processing web-service. Processing web-service is like the core of ProjectV solution. It creates pipelines based on config and processes all requests. When all the work is done, communication service sends back result to the client.
+
+#### For users
+
 ProjectV has three ways of communication with user:
 
 - [Desktop application](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Applications/ProjectV.DesktopApp);
 - [Console application](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/Applications/ProjectV.ConsoleApp);
 - [Telegram bot service](https://github.com/Vasar007/ProjectV/tree/master/ProjectV/WebServices/ProjectV.TelegramBotWebService).
 
-Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ProjectV Web services and process responses. On the other hand, Console app uses ProjectV Libraries directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web services but Console can be started without other services.
+Desktop app and Telegram bot service cannot appraise data and used for data visualization. They send requests to ProjectV Web-services and process responses. On the other hand, Console app uses ProjectV Libraries directly (at this moment). That is why you should launch desktop app and Telegram bot service with Web-services but Console can be started without other services.
