@@ -1,0 +1,11 @@
+- **[[Home]]**
+- **Project**
+  - [[Set-up-project]]
+  - [[Component-diagram]]
+- **Performance Optimization and Bug Hunting**
+  - [[Performance-Optimization-and-Bug-Hunting]]
+  - [[Performance-Optimization-and-Bug-Hunting-Run-Report]]
+  - 2026-12-15
+    - [[Performance-TMDb-and-Steam]]
+    - [[Bug-Hunting-Job-Completion]]
+    - [[Bug-Hunting-Service-Contracts]]
