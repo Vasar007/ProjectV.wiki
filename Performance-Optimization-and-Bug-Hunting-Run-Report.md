@@ -52,8 +52,22 @@ Of these cases, 322 ran locally and 13 required the database. The separate deskt
 [PR 479](https://github.com/Vasar007/ProjectV/pull/479) switched the console to the existing Acolyte exit codes at [06a7dc6e](https://github.com/Vasar007/ProjectV/commit/06a7dc6e9ae20c823b09812f9073c47184734960).
 Success still returns zero. Failure still returns minus one.
 
+### Stable packages in ProjectV 0.9.8
+
+The [December 15 trial](https://github.com/Vasar007/ProjectV/wiki/Bug-Hunting-Service-Contracts#price-experiment) used local candidates.
+On December 18, the team restored all four signed packages from nuget.org into empty caches.
+[PR 482](https://github.com/Vasar007/ProjectV/pull/482) integrated Acolyte.NET 3.0.0.
+[PR 483](https://github.com/Vasar007/ProjectV/pull/483) integrated SteamWebApiLib 2.0.0.
+
+Both Release builds, the format checks and the dependency audits passed.
+The main solution passed 331 tests without Docker. The desktop selection passed 56 tests. A separate F# run passed nine.
+These selections overlap. The 35 Steam cases and 40 extra price cases all passed in an isolated run.
+
+The [0.9.8 release](https://github.com/Vasar007/ProjectV/releases/tag/v0.9.8) includes both dependencies.
+The SDK handles catalog pages and prices. ProjectV selects games, builds the local index and applies the rating rules.
+
 ### Open work
 
-The two [package trials](https://github.com/Vasar007/ProjectV/wiki/Bug-Hunting-Service-Contracts#price-experiment) used local candidates. Repeat the tests with public packages before changing the version pins.
+[Issue 8](https://github.com/Vasar007/ProjectV/issues/8) covers deployment of the services after a successful build. CI already tests the code on Windows and Linux.
 [issue 55](https://github.com/Vasar007/ProjectV/issues/55) covers host profiling. The local search timings do not establish idle CPU usage for a running host.
 [issue 345](https://github.com/Vasar007/ProjectV/issues/345) concerns direct callers of the input manager. The shell already supplies its handler before that path runs.

@@ -8,7 +8,8 @@ Both failures depended on the caller and the data.
 - [Point table](#point-table) identifies the observable failures and the fixes.
 - [Price experiment](#price-experiment) separates a local trial from the published dependency.
 - [Test setup](#test-setup) explains what stays visible in a test.
-- [Limits](#limits) identifies the remaining work.
+- [Limits](#limits) separates the trial from the tests of the released packages.
+- [Stable packages](#stable-packages) records the results with the signed NuGet packages.
 
 ## Source
 
@@ -58,4 +59,12 @@ One deliberate fault sent the wrong bearer token. A second sent the right reques
 The joint trial used Acolyte.NET 3.0.0-rc.1 and SteamWebApiLib 2.0.0-rc.2.
 It passed 331 main tests without Docker, 56 desktop tests and a separate run of nine F# cases.
 These sets overlap. The trial used no live provider and did not publish or install a stable release.
-[issue 477](https://github.com/Vasar007/ProjectV/issues/477) and [issue 478](https://github.com/Vasar007/ProjectV/issues/478) track the two package updates. See the [run report](https://github.com/Vasar007/ProjectV/wiki/Performance-Optimization-and-Bug-Hunting-Run-Report#run-of-2026-12-15) for the merged work.
+
+## Stable packages
+
+The [published dependency versions](https://github.com/Vasar007/ProjectV/blob/v0.9.8/Sources/Directory.Packages.props) passed all 40 price cases in five caller cultures.
+The [adapter](https://github.com/Vasar007/ProjectV/blob/v0.9.8/Sources/Libraries/ExternalServices/ProjectV.SteamService/SteamApiClient.cs) calls the SDK without switching cultures.
+The test still uses local responses. It establishes how the client handles these inputs. It cannot establish how often Steam sends them.
+
+[PR 482](https://github.com/Vasar007/ProjectV/pull/482) and [PR 483](https://github.com/Vasar007/ProjectV/pull/483) closed the two package updates.
+See the [run report](https://github.com/Vasar007/ProjectV/wiki/Performance-Optimization-and-Bug-Hunting-Run-Report#stable-packages-in-projectv-098) for the combined results.
